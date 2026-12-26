@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Shanmukh Nath. Engineering the path from intent to action." src="https://capsule-render.vercel.app/api?type=waving&section=header&height=240&color=0:E0F7FF,50:BAE6FD,100:67E8F9&text=Shanmukh%20Nath&fontSize=46&fontColor=0A1F44&fontAlignY=36&desc=Engineering%20the%20path%20from%20intent%20to%20action&descSize=20&descAlignY=55&animation=fadeIn" />
+<img width="100%" alt="Vamshi Shanmukh Nath Seleswaram. Engineering the path from intent to action." src="https://capsule-render.vercel.app/api?type=waving&section=header&height=240&color=0:E0F7FF,50:BAE6FD,100:67E8F9&text=Vamshi%20Shanmukh%20Nath%20Seleswaram&fontSize=46&fontColor=0A1F44&fontAlignY=36&desc=Engineering%20the%20path%20from%20intent%20to%20action&descSize=20&descAlignY=55&animation=fadeIn" />
 
 ### I build software for the work that keeps a business moving.
 
