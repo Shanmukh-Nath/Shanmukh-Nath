@@ -1,148 +1,199 @@
-# Vamshi Shanmukh Nath Seleswaram
+<div align="center">
 
-\<div align="center">
+<img width="100%" alt="Vamshi Shanmukh Nath Seleswaram. Engineering the path from intent to action." src="https://capsule-render.vercel.app/api?type=waving&section=header&height=240&color=0:E0F7FF,50:BAE6FD,100:67E8F9&text=Vamshi%20Shanmukh%20Nath%20Seleswaram&fontSize=38&fontColor=0A1F44&fontAlignY=36&desc=Engineering%20the%20path%20from%20intent%20to%20action&descSize=20&descAlignY=55&animation=fadeIn" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:87CEFA,50\:B0E0E6,100\:E6F4FF&fontColor=142D4E&text=VAMSHI%20SHANMUKH%20NATH&fontSize=42&fontAlignY=38&desc=CTO%20%7C%20AI%20ENGINEER%20%7C%20ENTREPRENEUR&descSize=17&descColor=31577D&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:87CEFA,50\:B0E0E6,100\:E6F4FF\&fontColor=142D4E\&text=VAMSHI%20SHANMUKH%20NATH\&fontSize=42\&fontAlignY=38\&desc=CTO%20%7C%20AI%20ENGINEER%20%7C%20ENTREPRENEUR\&descSize=17\&descColor=31577D\&descAlignY=60\&animation=fadeIn)" width="100%"/>
+### I build software for the work that keeps a business moving.
 
-\<img src="[https://img.shields.io/badge/CTO-Kernn%20Automations-2589FE?style=flat-square&logo=briefcase&logoColor=white](https://img.shields.io/badge/CTO-Kernn%20Automations-2589FE?style=flat-square\&logo=briefcase\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/AI-Engineering-6366F1?style=flat-square&logo=openai&logoColor=white](https://img.shields.io/badge/AI-Engineering-6366F1?style=flat-square\&logo=openai\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Focus-Intelligent%20Systems-38BDF8?style=flat-square&logo=code&logoColor=white](https://img.shields.io/badge/Focus-Intelligent%20Systems-38BDF8?style=flat-square\&logo=code\&logoColor=white)"/>
+**CTO at Kernn Automations Private Limited**<br/>
+Software engineer, AI systems builder and entrepreneur
 
-\<br/>
+[The idea](#intent-in-controlled-action-out) &nbsp;&nbsp; [The products](#what-im-building) &nbsp;&nbsp; [The system](#one-system-every-layer) &nbsp;&nbsp; [The people](#building-builders)
 
-\<a href="[https://github.com/Shanmukh-Nath](https://github.com/Shanmukh-Nath)">
-\<img src="[https://komarev.com/ghpvc/?username=Shanmukh-Nath&style=flat-square&color=2589FE&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=Shanmukh-Nath\&style=flat-square\&color=2589FE\&label=PROFILE+VISITORS)"/>
-\</a>
+</div>
 
-\</div>
+<br/>
 
----
+Stock has to be counted. People have to be onboarded. Reports have to be right. I work where those everyday operations meet architecture, APIs, databases, cloud infrastructure and AI, and I stay with a problem from the first product decision to the production bug.
 
-## About Me
+<br/>
 
-I'm **Vamshi Shanmukh Nath Seleswaram**, a software engineer, entrepreneur, and CTO passionate about building intelligent technology and scalable software systems.
+## Intent in. Controlled action out.
 
-Currently leading engineering at **Kernn Automations Private Limited**, developing enterprise applications, AI-powered solutions, and business automation systems.
+**Prompt AI**, which we are developing, asks a simple question: *what if people could tell their ERP what they need, in their own words?*
 
-- CTO and Product Engineering Lead
-- Artificial Intelligence and Intelligent Automation
-- Software Architecture and SaaS Engineering
-- ERP Systems and Enterprise Applications
-- Technology Innovation and Entrepreneurship
+Understanding the sentence is only the start. An action inside a business system also has to be permitted, valid and checkable. This is the path I design for:
 
----
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Segoe UI, Helvetica, Arial, sans-serif","lineColor":"#0891B2","primaryTextColor":"#0A1F44","edgeLabelBackground":"#E0F7FF","tertiaryTextColor":"#0A1F44"}}}%%
+flowchart TB
+    A(["“Add a new employee”"]) --> B["<b>Understand</b><br/>turn words into a structured request"]
+    B --> C{"Permitted?"}
+    C -- yes --> D{"Complete<br/>and valid?"}
+    C -- no --> X["<b>Stop</b><br/>explain why"]
+    D -- no --> Q["<b>Ask</b><br/>for what is missing"]
+    Q --> B
+    D -- yes --> E["<b>Act</b><br/>through controlled ERP operations"]
+    E --> F(["<b>Verify and report</b><br/>show what actually changed"])
 
-## Technology Stack
+    classDef intent fill:#0A1F44,stroke:#22D3EE,stroke-width:3px,color:#FFFFFF
+    classDef step fill:#E0F7FF,stroke:#0891B2,stroke-width:2px,color:#0A1F44
+    classDef gate fill:#FFFFFF,stroke:#0891B2,stroke-width:2px,color:#0A1F44
+    classDef halt fill:#FFFFFF,stroke:#0A1F44,stroke-width:2px,stroke-dasharray:5 4,color:#0A1F44
+    classDef done fill:#67E8F9,stroke:#0A1F44,stroke-width:2px,color:#0A1F44
+    class A intent
+    class B,E step
+    class C,D gate
+    class X,Q halt
+    class F done
+```
 
-\<div align="center">
+<sub>An illustration of the design approach, not a record of shipped behaviour.</sub>
 
-### Programming Languages
+<br/>
 
-\<img src="[https://skillicons.dev/icons?i=python,js,ts,java,html,css&theme=light](https://skillicons.dev/icons?i=python,js,ts,java,html,css\&theme=light)" alt="Programming languages"/>
+## What I’m building
 
-### Frontend Engineering
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Segoe UI, Helvetica, Arial, sans-serif","lineColor":"#0891B2","primaryTextColor":"#0A1F44","titleColor":"#0A1F44","edgeLabelBackground":"#E0F7FF","tertiaryColor":"#E0F7FF","tertiaryTextColor":"#0A1F44"}}}%%
+flowchart TB
+    AI(["<b>Prompt AI</b><br/>natural-language layer"])
+    AI -. designed to sit over .-> ERP
 
-\<img src="[https://skillicons.dev/icons?i=react,vite,tailwind,materialui&theme=light](https://skillicons.dev/icons?i=react,vite,tailwind,materialui\&theme=light)" alt="Frontend technologies"/>
+    subgraph KERNN["Kernn Automations"]
+        direction TB
+        ERP["<b>ERP Opscale</b><br/>dairy and feeds operations"]
+        MORE["<b>Other ERP directions</b><br/>sales, school, gym, hospital"]
+        ERP ~~~ MORE
+    end
 
-### Backend and Databases
+    classDef layer fill:#0A1F44,stroke:#22D3EE,stroke-width:3px,color:#FFFFFF
+    classDef core fill:#67E8F9,stroke:#0A1F44,stroke-width:2px,color:#0A1F44
+    classDef next fill:#FFFFFF,stroke:#0891B2,stroke-width:2px,stroke-dasharray:5 4,color:#0A1F44
+    class AI layer
+    class ERP core
+    class MORE next
+    style KERNN fill:#F0FBFF,stroke:#7DD3FC,stroke-width:2px,color:#0A1F44
+```
 
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,django,postgres,mongodb,redis&theme=light](https://skillicons.dev/icons?i=nodejs,express,django,postgres,mongodb,redis\&theme=light)" alt="Backend technologies"/>
+### ERP Opscale
+Business software for **dairy farm and feeds** operations, built around connecting HR, inventory, supply chain and day-to-day processes in one place.
 
-### Cloud and Development Tools
+### Prompt AI
+Applied AI for ERP work: generating reports, adding employees and retrieving operational information through plain-language requests. *In development.*
 
-\<img src="[https://skillicons.dev/icons?i=azure,gcp,git,github,postman,flutter,vscode&theme=light](https://skillicons.dev/icons?i=azure,gcp,git,github,postman,flutter,vscode\&theme=light)" alt="Cloud and development tools"/>
+### Kernn Automations
+As CTO, I help shape what we build and how it reaches clients: architecture, deployment, licensing, support and the cost of keeping it all running. The company holds **DPIIT recognition**.
 
-\</div>
+### Novathon
+A student innovation and hackathon initiative that needs more than code: a website, an ambassador portal, college outreach, sponsorship development and a community worth joining.
 
----
+> **Next on the calendar:** Novathon Hackathon 2027, planned for **27–28 February 2027** in **Hyderabad**.
 
-## AI and Intelligent Systems
+<br/>
 
-\<div align="center">
+## One system, every layer
 
-\<img src="[https://img.shields.io/badge/LLM%20Integration-2589FE?style=flat-square&logo=openai&logoColor=white](https://img.shields.io/badge/LLM%20Integration-2589FE?style=flat-square\&logo=openai\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/RAG%20Pipelines-6366F1?style=flat-square&logo=databricks&logoColor=white](https://img.shields.io/badge/RAG%20Pipelines-6366F1?style=flat-square\&logo=databricks\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/MCP%20Servers-142D4E?style=flat-square&logo=anthropic&logoColor=white](https://img.shields.io/badge/MCP%20Servers-142D4E?style=flat-square\&logo=anthropic\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/AI%20Agents-38BDF8?style=flat-square&logo=probot&logoColor=white](https://img.shields.io/badge/AI%20Agents-38BDF8?style=flat-square\&logo=probot\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Workflow%20Automation-60A5FA?style=flat-square&logo=n8n&logoColor=white](https://img.shields.io/badge/Workflow%20Automation-60A5FA?style=flat-square\&logo=n8n\&logoColor=white)"/>
+A feature is finished when it works all the way down, for the right person, on real data.
 
-\</div>
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Segoe UI, Helvetica, Arial, sans-serif","lineColor":"#0891B2","primaryTextColor":"#0A1F44"}}}%%
+flowchart TB
+    U["<b>People and workflows</b><br/>the problem worth solving"]
+    I["<b>Interfaces</b><br/>web and mobile"]
+    L["<b>Application logic</b><br/>APIs, roles, business rules"]
+    D[("<b>Data</b><br/>models, migrations, recovery")]
+    C["<b>Infrastructure</b><br/>deployment, domains, cost"]
+    AI(["<b>Intelligence</b><br/>LLMs, RAG, MCP, agents"])
 
-My engineering interests include:
+    U --> I --> L --> D --> C
+    AI <--> L
 
-- AI-powered enterprise applications
-- LLM integrations and intelligent agents
-- Retrieval-Augmented Generation
-- MCP and tool orchestration
-- Scalable backend systems
-- Multi-tenant SaaS architecture
+    classDef a fill:#FFFFFF,stroke:#0891B2,stroke-width:2px,color:#0A1F44
+    classDef b fill:#E0F7FF,stroke:#0891B2,stroke-width:2px,color:#0A1F44
+    classDef c fill:#BAE6FD,stroke:#0891B2,stroke-width:2px,color:#0A1F44
+    classDef d fill:#7DD3FC,stroke:#0A1F44,stroke-width:2px,color:#0A1F44
+    classDef e fill:#0A1F44,stroke:#22D3EE,stroke-width:3px,color:#FFFFFF
+    class U a
+    class I b
+    class L c
+    class D d
+    class C,AI e
+```
 
----
+### The toolkit, by job
 
-## Projects and Initiatives
+**Shape the interface**
 
-| Project                               | Focus                                                   |
-| ------------------------------------- | ------------------------------------------------------- |
-| [Kernn Automations](https://kernn.ai) | Enterprise software, ERP systems, SaaS and automation   |
-| ERP Opscale                           | ERP ecosystem for dairy, feeds, and business operations |
-| Prompt AI                             | Natural-language interaction with enterprise software   |
-| [Novathon](https://novathon.kernn.ai) | Student innovation and hackathon initiative             |
+<img alt="React, Vite, JavaScript, TypeScript, Tailwind CSS, Material UI, Flutter" src="https://skillicons.dev/icons?i=react,vite,js,ts,tailwind,materialui,flutter&theme=light&perline=7" height="40" />
 
----
+**Run the logic**
 
-## GitHub Analytics
+<img alt="Python, Django, Node.js, Express" src="https://skillicons.dev/icons?i=python,django,nodejs,express&theme=light" height="40" />
 
-\<div align="center">
+**Keep the data**
 
-\<img src="./profile/stats.svg" width="49%" alt="GitHub statistics"/>
-\<img src="./profile/top-langs.svg" width="49%" alt="Top programming languages"/>
+<img alt="PostgreSQL, Sequelize, MongoDB, Redis" src="https://skillicons.dev/icons?i=postgres,sequelize,mongodb,redis&theme=light" height="40" />
 
-\</div>
+**Ship and operate**
 
----
+<img alt="Azure, Google Cloud, Vercel, Cloudflare, Git, GitHub, Postman" src="https://skillicons.dev/icons?i=azure,gcp,vercel,cloudflare,git,github,postman&theme=light&perline=7" height="40" />
 
-## Contribution Animation
+<br/>
 
-\<div align="center">
+<details>
+<summary><b>Field notes: problems that don’t show up in a demo</b></summary>
+<br/>
 
-\<img src="[https://raw.githubusercontent.com/Shanmukh-Nath/Shanmukh-Nath/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Shanmukh-Nath/Shanmukh-Nath/output/github-contribution-grid-snake.svg)" width="100%" alt="GitHub contribution animation"/>
+| The problem | The work |
+| :-- | :-- |
+| Multi-gigabyte database dumps | Planning restores, including what high-volume data can safely stay behind |
+| PostgreSQL version and extension mismatches | Investigating compatibility during migrations |
+| Many interdependent Sequelize models | Working through migration planning |
+| Identity and integration | JWT sessions, bcrypt hashing, Microsoft Graph troubleshooting |
+| Startup-sized budgets | Weighing hosting choices against reliability and team capacity |
 
-\</div>
+</details>
 
----
+<br/>
 
-## Engineering Philosophy
+## Building builders
 
-- Innovation over imitation
-- Systems over isolated solutions
-- Automation over repetitive processes
-- Impact over vanity metrics
-- Continuous learning over stagnation
+**A 12-week Full Stack Developer Internship at Kernn.** I designed and lead a programme where learning ends in a working project:
 
----
+> **Frontend** → **Backend** → **Databases** → **Authentication** → **Deployment** → **Final project**
 
-## Connect
+**Community.** I have served as President of the **Alan Turing Club**, and Novathon carries the same instinct further: give students a place to build, collaborate and be seen.
 
-\<div align="center">
+<br/>
 
-\<a href="[https://github.com/Shanmukh-Nath](https://github.com/Shanmukh-Nath)">
-\<img src="[https://img.shields.io/badge/GitHub-142D4E?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-142D4E?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+## How I aim to build
 
-\<a href="[https://kernn.ai](https://kernn.ai)">
-\<img src="[https://img.shields.io/badge/Kernn%20Automations-2589FE?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Kernn%20Automations-2589FE?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
-\</a>
+| Choose | over |
+| :-- | :-- |
+| **Original thinking** | imitation |
+| **Connected systems** | isolated fixes |
+| **Automation** | repetitive effort |
+| **Useful impact** | vanity metrics |
+| **Continuous learning** | standing still |
 
-\<a href="[https://novathon.kernn.ai](https://novathon.kernn.ai)">
-\<img src="[https://img.shields.io/badge/Novathon-6366F1?style=for-the-badge&logo=rocket&logoColor=white](https://img.shields.io/badge/Novathon-6366F1?style=for-the-badge\&logo=rocket\&logoColor=white)"/>
-\</a>
+<br/>
 
-\</div>
+## Foundation
 
-\<div align="center">
+**B.Tech in Computer Science and Engineering (AI and ML)**<br/>
+Malla Reddy University, class of 2024, CGPA 8.5 / 10
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:87CEFA,50\:B0E0E6,100\:E6F4FF](https://capsule-render.vercel.app/api?type=waving\&height=140\&section=footer\&color=0:87CEFA,50\:B0E0E6,100\:E6F4FF)"/>
+<br/>
 
-**The future isn't something we wait for. It's something we engineer.**
+<div align="center">
 
-\<sub>Vamshi Shanmukh Nath Seleswaram | Software Engineering | AI | Innovation\</sub>
+### The best software gives people their attention back.
 
-\</div>
+If you are working on business systems, applied AI or student innovation,<br/>
+I would like to hear what you are building.
+
+**[@Shanmukh-Nath](https://github.com/Shanmukh-Nath)**
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=130&color=0:E0F7FF,50:BAE6FD,100:67E8F9" />
+
+</div>
