@@ -1,126 +1,109 @@
 <div align="center">
 
-<img width="100%" alt="Vamshi Shanmukh Nath Seleswaram. Engineering the path from intent to action." src="https://capsule-render.vercel.app/api?type=waving&section=header&height=240&color=0:E0F7FF,50:BAE6FD,100:67E8F9&text=Vamshi%20Shanmukh%20Nath%20Seleswaram&fontSize=38&fontColor=0A1F44&fontAlignY=36&desc=Engineering%20the%20path%20from%20intent%20to%20action&descSize=20&descAlignY=55&animation=fadeIn" />
+<img width="100%" alt="Shanmukh Nath. Engineering the path from intent to action." src="https://capsule-render.vercel.app/api?type=waving&section=header&height=240&color=0:E0F7FF,50:BAE6FD,100:67E8F9&text=Shanmukh%20Nath&fontSize=46&fontColor=0A1F44&fontAlignY=36&desc=Engineering%20the%20path%20from%20intent%20to%20action&descSize=20&descAlignY=55&animation=fadeIn" />
 
 ### I build software for the work that keeps a business moving.
 
 **CTO at Kernn Automations Private Limited**<br/>
 Software engineer, AI systems builder and entrepreneur
 
-[The idea](#intent-in-controlled-action-out) &nbsp;&nbsp; [The products](#what-im-building) &nbsp;&nbsp; [The system](#one-system-every-layer) &nbsp;&nbsp; [The people](#building-builders)
+[Open files](#open-files) &nbsp;&nbsp; [The vault](#the-vault) &nbsp;&nbsp; [Toolkit](#the-toolkit) &nbsp;&nbsp; [People](#building-builders)
 
 </div>
 
 <br/>
 
-Stock has to be counted. People have to be onboarded. Reports have to be right. I work where those everyday operations meet architecture, APIs, databases, cloud infrastructure and AI, and I stay with a problem from the first product decision to the production bug.
+Stock has to be counted. People have to be onboarded. Reports have to be right. I work where those everyday operations meet software and AI, and I like taking an idea all the way to something people can use.
 
 <br/>
 
-## Intent in. Controlled action out.
+## Open files
 
-**Prompt AI**, which we are developing, asks a simple question: *what if people could tell their ERP what they need, in their own words?*
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
 
-Understanding the sentence is only the start. An action inside a business system also has to be permitted, valid and checkable. This is the path I design for:
+<h3>ERP Opscale</h3>
 
-```mermaid
-%%{init: {"theme":"base","themeVariables":{"fontFamily":"Segoe UI, Helvetica, Arial, sans-serif","lineColor":"#0891B2","primaryTextColor":"#0A1F44","edgeLabelBackground":"#E0F7FF","tertiaryTextColor":"#0A1F44"}}}%%
-flowchart TB
-    A(["“Add a new employee”"]) --> B["<b>Understand</b><br/>turn words into a structured request"]
-    B --> C{"Permitted?"}
-    C -- yes --> D{"Complete<br/>and valid?"}
-    C -- no --> X["<b>Stop</b><br/>explain why"]
-    D -- no --> Q["<b>Ask</b><br/>for what is missing"]
-    Q --> B
-    D -- yes --> E["<b>Act</b><br/>through controlled ERP operations"]
-    E --> F(["<b>Verify and report</b><br/>show what actually changed"])
+<img alt="status: building" src="https://img.shields.io/badge/status-building-22D3EE?style=for-the-badge&labelColor=0A1F44" />
 
-    classDef intent fill:#0A1F44,stroke:#22D3EE,stroke-width:3px,color:#FFFFFF
-    classDef step fill:#E0F7FF,stroke:#0891B2,stroke-width:2px,color:#0A1F44
-    classDef gate fill:#FFFFFF,stroke:#0891B2,stroke-width:2px,color:#0A1F44
-    classDef halt fill:#FFFFFF,stroke:#0A1F44,stroke-width:2px,stroke-dasharray:5 4,color:#0A1F44
-    classDef done fill:#67E8F9,stroke:#0A1F44,stroke-width:2px,color:#0A1F44
-    class A intent
-    class B,E step
-    class C,D gate
-    class X,Q halt
-    class F done
-```
+Business software for<br/><b>dairy and feeds</b> operations.
 
-<sub>An illustration of the design approach, not a record of shipped behaviour.</sub>
+</td>
+<td width="50%" align="center" valign="top">
 
-<br/>
+<h3>Novathon</h3>
 
-## What I’m building
+<img alt="next: Feb 2027" src="https://img.shields.io/badge/next-Feb_2027-7DD3FC?style=for-the-badge&labelColor=0A1F44" />
 
-```mermaid
-%%{init: {"theme":"base","themeVariables":{"fontFamily":"Segoe UI, Helvetica, Arial, sans-serif","lineColor":"#0891B2","primaryTextColor":"#0A1F44","titleColor":"#0A1F44","edgeLabelBackground":"#E0F7FF","tertiaryColor":"#E0F7FF","tertiaryTextColor":"#0A1F44"}}}%%
-flowchart TB
-    AI(["<b>Prompt AI</b><br/>natural-language layer"])
-    AI -. designed to sit over .-> ERP
+A hackathon for student builders.<br/><b>Hyderabad, 27–28 February.</b>
 
-    subgraph KERNN["Kernn Automations"]
-        direction TB
-        ERP["<b>ERP Opscale</b><br/>dairy and feeds operations"]
-        MORE["<b>Other ERP directions</b><br/>sales, school, gym, hospital"]
-        ERP ~~~ MORE
-    end
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
 
-    classDef layer fill:#0A1F44,stroke:#22D3EE,stroke-width:3px,color:#FFFFFF
-    classDef core fill:#67E8F9,stroke:#0A1F44,stroke-width:2px,color:#0A1F44
-    classDef next fill:#FFFFFF,stroke:#0891B2,stroke-width:2px,stroke-dasharray:5 4,color:#0A1F44
-    class AI layer
-    class ERP core
-    class MORE next
-    style KERNN fill:#F0FBFF,stroke:#7DD3FC,stroke-width:2px,color:#0A1F44
-```
+<h3>Kernn Automations</h3>
 
-### ERP Opscale
-Business software for **dairy farm and feeds** operations, built around connecting HR, inventory, supply chain and day-to-day processes in one place.
+<img alt="role: CTO" src="https://img.shields.io/badge/role-CTO-67E8F9?style=for-the-badge&labelColor=0A1F44" />
 
-### Prompt AI
-Applied AI for ERP work: generating reports, adding employees and retrieving operational information through plain-language requests. *In development.*
+Business software and automation.<br/><b>DPIIT recognised.</b>
 
-### Kernn Automations
-As CTO, I help shape what we build and how it reaches clients: architecture, deployment, licensing, support and the cost of keeping it all running. The company holds **DPIIT recognition**.
+</td>
+<td width="50%" align="center" valign="top">
 
-### Novathon
-A student innovation and hackathon initiative that needs more than code: a website, an ambassador portal, college outreach, sponsorship development and a community worth joining.
+<h3>The classroom</h3>
 
-> **Next on the calendar:** Novathon Hackathon 2027, planned for **27–28 February 2027** in **Hyderabad**.
+<img alt="programme: 12 weeks" src="https://img.shields.io/badge/programme-12_weeks-BAE6FD?style=for-the-badge&labelColor=0A1F44" />
+
+A full-stack internship I designed,<br/><b>ending in a real project.</b>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
-## One system, every layer
+## The vault
 
-A feature is finished when it works all the way down, for the right person, on real data.
+Some things are better shipped than announced.
 
-```mermaid
-%%{init: {"theme":"base","themeVariables":{"fontFamily":"Segoe UI, Helvetica, Arial, sans-serif","lineColor":"#0891B2","primaryTextColor":"#0A1F44"}}}%%
-flowchart TB
-    U["<b>People and workflows</b><br/>the problem worth solving"]
-    I["<b>Interfaces</b><br/>web and mobile"]
-    L["<b>Application logic</b><br/>APIs, roles, business rules"]
-    D[("<b>Data</b><br/>models, migrations, recovery")]
-    C["<b>Infrastructure</b><br/>deployment, domains, cost"]
-    AI(["<b>Intelligence</b><br/>LLMs, RAG, MCP, agents"])
+<div align="center">
 
-    U --> I --> L --> D --> C
-    AI <--> L
+<img alt="access: sealed" src="https://img.shields.io/badge/access-sealed-0891B2?style=for-the-badge&labelColor=0A1F44" />
 
-    classDef a fill:#FFFFFF,stroke:#0891B2,stroke-width:2px,color:#0A1F44
-    classDef b fill:#E0F7FF,stroke:#0891B2,stroke-width:2px,color:#0A1F44
-    classDef c fill:#BAE6FD,stroke:#0891B2,stroke-width:2px,color:#0A1F44
-    classDef d fill:#7DD3FC,stroke:#0A1F44,stroke-width:2px,color:#0A1F44
-    classDef e fill:#0A1F44,stroke:#22D3EE,stroke-width:3px,color:#FFFFFF
-    class U a
-    class I b
-    class L c
-    class D d
-    class C,AI e
-```
+</div>
 
-### The toolkit, by job
+<details>
+<summary><b>🔒 File 01: Project ████████</b></summary>
+<br/>
+
+> What it does: ███████ ████ ██ ███████<br/>
+> How it works: ████ ██████ ███ ████<br/>
+> Clearance needed: **a very good conversation**
+
+</details>
+
+<details>
+<summary><b>🔒 File 02: The ███████ experiment</b></summary>
+<br/>
+
+> You opened it anyway. Curiosity is a good trait in a builder.<br/>
+> Contents: ██████████████
+
+</details>
+
+<details>
+<summary><b>🔓 File 03: The one secret I can share</b></summary>
+<br/>
+
+> Watch how people work around their software. The next feature is usually hiding there.
+
+</details>
+
+<br/>
+
+## The toolkit
 
 **Shape the interface**
 
@@ -140,27 +123,7 @@ flowchart TB
 
 <br/>
 
-<details>
-<summary><b>Field notes: problems that don’t show up in a demo</b></summary>
-<br/>
-
-| The problem | The work |
-| :-- | :-- |
-| Multi-gigabyte database dumps | Planning restores, including what high-volume data can safely stay behind |
-| PostgreSQL version and extension mismatches | Investigating compatibility during migrations |
-| Many interdependent Sequelize models | Working through migration planning |
-| Identity and integration | JWT sessions, bcrypt hashing, Microsoft Graph troubleshooting |
-| Startup-sized budgets | Weighing hosting choices against reliability and team capacity |
-
-</details>
-
-<br/>
-
 ## Building builders
-
-**A 12-week Full Stack Developer Internship at Kernn.** I designed and lead a programme where learning ends in a working project:
-
-> **Frontend** → **Backend** → **Databases** → **Authentication** → **Deployment** → **Final project**
 
 **Community.** I have served as President of the **Alan Turing Club**, and Novathon carries the same instinct further: give students a place to build, collaborate and be seen.
 
@@ -181,7 +144,7 @@ flowchart TB
 ## Foundation
 
 **B.Tech in Computer Science and Engineering (AI and ML)**<br/>
-Malla Reddy University, class of 2024, CGPA 8.5 / 10
+University: ████████ &nbsp; Class of: ████
 
 <br/>
 
@@ -193,6 +156,10 @@ If you are working on business systems, applied AI or student innovation,<br/>
 I would like to hear what you are building.
 
 **[@Shanmukh-Nath](https://github.com/Shanmukh-Nath)**
+
+<a href="https://linkedin.com/in/svsn"><img alt="LinkedIn" src="https://skillicons.dev/icons?i=linkedin" height="48" /></a>
+&nbsp;&nbsp;
+<a href="https://www.instagram.com/shanmukh_nath/"><img alt="Instagram" src="https://skillicons.dev/icons?i=instagram" height="48" /></a>
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=130&color=0:E0F7FF,50:BAE6FD,100:67E8F9" />
 
